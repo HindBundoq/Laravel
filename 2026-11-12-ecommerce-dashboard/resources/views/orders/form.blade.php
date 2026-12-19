@@ -35,7 +35,7 @@ $lines=old('items',$existing ?: [['product_id'=>'','quantity'=>1]]);
 @endforeach
 </div>
 @error('items')<p class="error">{{ $message }}</p>@enderror
-@foreach($errors->get('items.*') as $messages)@foreach($messages as $message)<p class="error">{{ $message }}</p>@endforeach @endforeach
+@foreach($errors->get('items.*') as $message)<p class="error">{{ $message }}</p>@endforeach
 <button type="button" class="btn ghost" id="add-line">Add another product</button>
 <script>
 const lines=document.querySelector('#order-lines');
