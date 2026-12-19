@@ -9,13 +9,13 @@ Each assignment is kept in its own folder. The date in the folder name is the LM
 
 | LMS deadline | Assignment | Folder | Status |
 | --- | --- | --- | --- |
-| 2026-10-19 | PHP OOP | `2026-10-19-oop-task/` | To implement based on the original PHP task |
-| 2026-10-25 | PHP CRUD API | `2026-10-25-api-task/` | To implement using the OOP project |
+| 2026-10-19 | PHP OOP | `[2026-10-19-oop-task](2026-10-19-oop-task/)` | Implemented as a product inventory example; original prior-week project unavailable |
+| 2026-10-25 | PHP CRUD API | `[2026-10-25-api-task](2026-10-25-api-task/)` | Implemented as a product REST API and fetch frontend |
 | 2026-11-04 | MVC: controller to view | [task1-controller-to-view](task1-controller-to-view/) | Existing implementation |
 | 2026-11-04 | Laravel frontend | [task2](task2/) | Existing Laravel frontend |
-| 2026-11-10 | Eloquent relationships | `2026-11-10-relations/` | To implement |
-| 2026-11-10 | Users CRUD | `2026-11-10-users-crud/` | To implement |
-| 2026-11-12 | E-commerce admin dashboard | `2026-11-12-ecommerce-dashboard/` | To implement |
+| 2026-11-10 | Eloquent relationships | `[2026-11-10-relations](2026-11-10-relations/)` | Implemented |
+| 2026-11-10 | Users CRUD | `[2026-11-10-users-crud](2026-11-10-users-crud/)` | Implemented |
+| 2026-11-12 | E-commerce admin dashboard | `[2026-11-12-ecommerce-dashboard](2026-11-12-ecommerce-dashboard/)` | Implemented |
 
 ## Existing assignments
 
